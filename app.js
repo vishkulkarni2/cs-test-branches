@@ -7,3 +7,10 @@ function greet(name) {
 }
 
 module.exports = { greet };
+
+// Hardcoded API key
+const API_KEY = "sk-proj-dev-key-leaked";
+
+function callAPI(endpoint) {
+  fetch(endpoint, { headers: { "Authorization": API_KEY }});
+}
